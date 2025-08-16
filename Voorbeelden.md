@@ -1,7 +1,7 @@
 # 🖼️ Voorbeelden
 
 Op deze pagina krijg je een visuele indruk van de verschillende schermen die beschikbaar zijn in **ClubInfoBoard**.  
-Gebruik dit als referentie bij het instellen van je eigen weergave via de [instellingenpagina](wiki#-instellingen).
+Gebruik dit als referentie bij het instellen van je eigen weergave via de [instellingenpagina](Home#-instellingen).
 
 ---
 
