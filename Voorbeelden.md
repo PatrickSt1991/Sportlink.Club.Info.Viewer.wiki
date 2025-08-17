@@ -27,7 +27,7 @@ Toont de komende wedstrijden met tijd, teams, locatie en eventueel veld- of klee
 
 Toont de recente wedstrijdresultaten van de vereniging.
 
-![Uitslagen](https://raw.githubusercontent.com/PatrickSt1991/Sportlink.Club.Info.Viewer/refs/heads/main/docs/screenshots/matchResults.png)
+![Uitslagen](https://github.com/PatrickSt1991/Sportlink.Club.Info.Viewer/blob/c7c79f6e2dd8c4532d7426d48c1b77e4c20bb219/.screenshots/matchResults.png?raw=true)
 
 ---
 
