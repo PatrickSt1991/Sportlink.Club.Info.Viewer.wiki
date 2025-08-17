@@ -19,7 +19,7 @@ __Club zoeken via Sportlink Proxy__
 
 Toont de komende wedstrijden met tijd, teams, locatie en eventueel veld- of kleedkamerindeling.
 
-![Programma](./screenshots/programma_new.png)
+![Uitslagen](https://raw.githubusercontent.com/PatrickSt1991/Sportlink.Club.Info.Viewer/refs/heads/main/docs/screenshots/programma_new.png)
 
 ---
 
@@ -27,7 +27,7 @@ Toont de komende wedstrijden met tijd, teams, locatie en eventueel veld- of klee
 
 Toont de recente wedstrijdresultaten van de vereniging.
 
-![Uitslagen](https://raw.githubusercontent.com/PatrickSt1991/Sportlink.Club.Info.Viewer/refs/heads/main/docs/screenshots/programma_new.png)
+![Uitslagen](https://raw.githubusercontent.com/PatrickSt1991/Sportlink.Club.Info.Viewer/refs/heads/main/docs/screenshots/matchResults.png)
 
 ---
 
